@@ -1,0 +1,4 @@
+node_modules/
+client/cient-food/node_modules/
+api/node_modules/
+.env
